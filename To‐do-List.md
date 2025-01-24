@@ -4,17 +4,17 @@ Overall: (medium priority)
 * Notifications (workout reminders etc)
 * Documentation
 
-Stats: (high priority)
-* Display workout statistics
-* Display eating statistics
-* Display sleeping statistics
-
 Eat: (high priority)
 * Allow for changing daily caloric and macro goals
 * Allow for adding new meal entries
 * Allow for editing old meal entries 
 * Allow for reusing old meal entries 
 * Have a dataset of common items (or fetch it with an API) with their macronutrients
+
+Stats: (high priority)
+* Display workout statistics
+* Display eating statistics
+* Display sleeping statistics
 
 Settings: (medium priority)
 * Fix the look of this screen
