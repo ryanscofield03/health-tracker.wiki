@@ -1,4 +1,5 @@
 Overall: (medium priority)
+* Allow for swiping left and right on pages for navigation
 * Clean up animations
 * Testing 
 * Notifications (workout reminders etc)
