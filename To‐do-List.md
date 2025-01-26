@@ -27,7 +27,3 @@ Workout: (medium priority - hard)
      - adding their own exercises (not predefined)
      - changing measurements from weight & reps to something else such as distance & time)
 
-Sleep: (low priority - easy)
-* Fix small issue with timepicker auto selected - will have to make TimePicker composable from scratch)
-* May be a better way to show the user's rating (e.g. just display the face that they selected rather than using colour)
-
