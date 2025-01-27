@@ -5,12 +5,12 @@ Overall: (medium priority)
 * Notifications (workout reminders etc)
 * Documentation
 
-Eat: (high priority - some easy some hard)
-* Allow for changing daily caloric and macro goals
+Eat: (high priority - hard)
 * Allow for adding new meal entries
 * Allow for editing old meal entries 
 * Allow for reusing old meal entries 
 * Have a dataset of common items (or fetch it with an API) with their macronutrients
+* Maybe update the macro/calorie dialog to instead allow for calories to be typed in and then have a pie graph for changing macro proportions
 
 Stats: (high priority - medium)
 * Display workout statistics
