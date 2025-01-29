@@ -1,5 +1,4 @@
 Overall: (medium priority)
-* Allow for swiping left and right on pages for navigation
 * Clean up animations
 * Testing 
 * Notifications (workout reminders etc)
@@ -13,9 +12,10 @@ Eat: (high priority - hard)
 * Maybe update the macro/calorie dialog to instead allow for calories to be typed in and then have a pie graph for changing macro proportions
 
 Stats: (high priority - medium)
-* Display workout statistics
-* Display eating statistics
-* Display sleeping statistics
+* Fix the look of this (small fix)
+* Fetch real data from database (pretty trivial)
+* Setup saving workout history when the user saves a workout (this is for stat page)
+* Make it feel less clunky to scroll graphs vs. pages
 
 Settings: (medium priority - hard)
 * Fix the look of this screen
