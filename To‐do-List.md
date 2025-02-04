@@ -9,10 +9,9 @@ Eat: (high priority - hard)
 * Allow for editing old meal entries 
 * Allow for reusing old meal entries 
 * Have a dataset of common items (or fetch it with an API) with their macronutrients
-* Maybe update the macro/calorie dialog to instead allow for calories to be typed in and then have a pie graph for changing macro proportions
 
 Stats: (high priority - medium)
-* Fix the look of this (small fix)
+* Fix the look of this (looks a bit unstructured right now)
 * Fetch real data from database (pretty trivial)
 * Setup saving workout history when the user saves a workout (this is for stat page)
 * Make it feel less clunky to scroll graphs vs. pages
