@@ -8,9 +8,9 @@ Eat: (high priority - hard) - happy with look and feel
 * Have a dataset of common items (or fetch it with an API) with their macronutrients
 
 Stats: (high priority - medium)
-* Fix the look of this (looks a bit unstructured right now)
+* Minor touches to the look of the pages
+* Dont allow the user to scroll pages if they are scrolling a graph or lazy row 
 * Fetch real data from database for EAT (pretty trivial)
-* Make it feel less clunky to scroll graphs vs. pages
 
 Settings: (medium priority - hard)
 * Fix the look of this screen
