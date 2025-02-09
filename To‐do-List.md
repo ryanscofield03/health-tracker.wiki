@@ -1,11 +1,8 @@
 Overall: (medium priority)
-* Clean up animations
 * Testing 
 * Notifications (workout reminders etc)
-* Documentation
 
 Eat: (high priority - hard)
-* Allow for adding new meal entries
 * Allow for editing old meal entries 
 * Allow for reusing old meal entries 
 * Have a dataset of common items (or fetch it with an API) with their macronutrients
@@ -22,6 +19,8 @@ Settings: (medium priority - hard)
 * Have settings actually influence the application
 
 Workout: (medium priority - hard)
+* Update the look of the workout entry page
+* Update creating workout page (selecing exercises)
 * Allow for more user freedom 
      - adding their own exercises (not predefined)
      - changing measurements from weight & reps to something else such as distance & time)
