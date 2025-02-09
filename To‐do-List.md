@@ -1,6 +1,7 @@
 Overall: (medium priority)
 * Testing 
 * Notifications (workout reminders etc)
+* Landscape usage ?
 
 Eat: (high priority - hard) - happy with look and feel
 * Allow for editing old meal entries 
