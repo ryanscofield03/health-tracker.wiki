@@ -20,7 +20,6 @@ Workout:
      - changing measurements from weight & reps to something else such as distance & time)
 
 Stats: Done ?
-* Update nutrient goals in graphs when they change on eat page (easy)
 
 Sleep: Done ?
 
