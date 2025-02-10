@@ -10,8 +10,7 @@ Eat: finish first 2 monday
 * (?) Allow for reusing food items and move quantity value into the crossref relationship rather than coupling it with Food)
 * FIX - bug where food does not always save along side a meal
 
-Stats: finish all of this monday 
-* Dont allow the user to scroll pages if they are scrolling a graph or lazy row 
+Stats: Done ? 
 
 Settings: 
 * Fix the look of this screen
