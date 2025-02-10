@@ -1,4 +1,5 @@
 Overall: 
+* Give sliders a little more precision (+/- button)
 * Testing 
 * Notifications (workout reminders etc)
 * Landscape usage ?
