@@ -4,13 +4,10 @@ Overall:
 * Landscape usage ?
 
 Eat: 
-* Allow for editing old meal entries 
 * Allow for editing food entries
 * Allow for reusing old meal entries 
 * Have a dataset of common items (or fetch it with an API) with their macronutrients
 * (?) Allow for reusing food items and move quantity value into the crossref relationship rather than coupling it with Food)
-
-Stats: Done ? 
 
 Settings: 
 * Fix the look of this screen
@@ -23,6 +20,9 @@ Workout:
 * Allow for more user freedom 
      - adding their own exercises (not predefined)
      - changing measurements from weight & reps to something else such as distance & time)
+
+Stats: Done ?
+* Update nutrient goals in graphs when they change on eat page
 
 Sleep: Done ?
 
