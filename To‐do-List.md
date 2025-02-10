@@ -8,6 +8,7 @@ Eat: finish first 2 monday
 * Allow for reusing old meal entries 
 * Have a dataset of common items (or fetch it with an API) with their macronutrients
 * (?) Allow for reusing food items and move quantity value into the crossref relationship rather than coupling it with Food)
+* FIX - bug where food does not always save along side a meal
 
 Stats: finish all of this monday 
 * add fake data for old meals with a script
