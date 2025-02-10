@@ -1,5 +1,4 @@
 Overall: 
-* Give sliders a little more precision (+/- button) (easy)
 * Testing (JUnit doesn't seem to work - will look into this)
 * Notifications (workout reminders etc) (hard)
 * Landscape usage (hard)
