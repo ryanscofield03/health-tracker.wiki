@@ -15,9 +15,8 @@ Settings:
 
 Workout: 
 * Update the look of the workout entry page (medium)
-* Update creating workout page (selecing exercises) (medium)
+* Update creating workout page (selecing exercises, adding your own) (medium)
 * Allow for more user freedom (hard)
-     - adding their own exercises (not predefined)
      - changing measurements from weight & reps to something else such as distance & time)
 
 Stats: Done ?
