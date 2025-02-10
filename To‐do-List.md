@@ -11,8 +11,6 @@ Eat: finish first 2 monday
 * FIX - bug where food does not always save along side a meal
 
 Stats: finish all of this monday 
-* look into color coding or perhaps just making the macro selection buttons smaller (thinking a row with each macro icon colour coded at the top)
-* Minor touches to the look of the pages
 * Dont allow the user to scroll pages if they are scrolling a graph or lazy row 
 
 Settings: 
