@@ -2,7 +2,6 @@ Overall:
 * Testing (JUnit doesn't seem to work - will look into this)
 * Notifications (workout reminders etc) (hard)
 * Landscape usage (hard)
-* Update or remove welcome page (easy)
 * Create an app logo and possibly change the name (medium)
 
 Eat: 
