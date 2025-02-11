@@ -16,7 +16,6 @@ Settings:
 * Have settings actually influence the application (hard)
 
 Workout: 
-* Update creating workout page (selecing exercises, adding your own) (medium)
 * Allow for more user freedom (hard)
      - changing measurements from weight & reps to something else such as distance & time)
 
