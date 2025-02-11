@@ -2,7 +2,7 @@ Overall:
 * Testing (JUnit doesn't seem to work - will look into this)
 * Notifications (workout reminders etc) (hard)
 * Landscape usage (hard)
-* Create an app logo and possibly change the name (medium)
+* Update app logo and possibly change the name (medium)
 
 Eat: 
 * Allow for reusing old meal entries (medium)
