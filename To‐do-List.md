@@ -10,8 +10,6 @@ Eat:
 * (?) Move quantity value into the crossref of relationship between Meal and Food rather than coupling it with Food) (medium - a decent amount of refactoring)
 
 Settings: 
-* Fix the look of this screen (medium)
-* Allow for the user to change settings (easy)
 * Have settings actually influence the application (hard)
 
 Workout: 
