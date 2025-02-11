@@ -16,7 +16,7 @@ Settings:
 * Have settings actually influence the application (hard)
 
 Workout: 
-* Update the look of the workout entry page (medium)
+* Make run workout page hold each exercise in a page of a HorizontalPager (medium)
 * Update creating workout page (selecing exercises, adding your own) (medium)
 * Allow for more user freedom (hard)
      - changing measurements from weight & reps to something else such as distance & time)
