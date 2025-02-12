@@ -5,7 +5,6 @@ Overall:
 * Update app logo and possibly change the name (medium)
 
 Eat: 
-* Allow for reusing old meal entries (medium)
 * Have a dataset of common items (or fetch it with an API) with their macronutrients (hard)
 * (?) Move quantity value into the crossref of relationship between Meal and Food rather than coupling it with Food) (medium - a decent amount of refactoring)
 
