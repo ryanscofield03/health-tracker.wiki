@@ -2,7 +2,6 @@ Overall:
 * Testing (JUnit doesn't seem to work - will look into this)
 * Notifications (workout reminders etc) (hard)
 * Landscape usage (hard)
-* Update app logo and possibly change the name (medium)
 
 Eat: 
 * Have a dataset of common items (or fetch it with an API) with their macronutrients (hard)
