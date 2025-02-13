@@ -1,10 +1,9 @@
 Overall: 
 * Testing (JUnit doesn't seem to work - will look into this)
-* Notifications (workout reminders etc) (hard)
+* Notifications - workout reminders - done (?)
 * Landscape usage (hard)
 
 Eat: 
-* Have a dataset of common items (or fetch it with an API) with their macronutrients (hard)
 * (?) Move quantity value into the crossref of relationship between Meal and Food rather than coupling it with Food) (medium - a decent amount of refactoring)
 
 Settings: 
