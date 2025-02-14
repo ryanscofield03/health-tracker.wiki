@@ -3,9 +3,6 @@ Overall:
 * Notifications - workout reminders - done (?)
 * Landscape usage (hard)
 
-Eat: 
-* (?) Move quantity value into the crossref of relationship between Meal and Food rather than coupling it with Food) (medium - a decent amount of refactoring)
-
 Settings: 
 * Have settings actually influence the application (hard)
 
@@ -16,4 +13,6 @@ Workout:
 Stats: Done ?
 
 Sleep: Done ?
+
+Eat: Done ?
 
