@@ -1,4 +1,4 @@
-[Note 2 Dec 2024.pdf](https://github.com/user-attachments/files/18813863/Note.2.Dec.2024.pdf)
+[PDF of design sketches](https://github.com/user-attachments/files/18813863/Note.2.Dec.2024.pdf)
 
 <img src="https://github.com/user-attachments/assets/cdee581d-444d-45ae-badd-7232a8ab2857" alt="image" width="400">
 <img src="https://github.com/user-attachments/assets/3bfcab5f-962c-49e9-9cca-4f1bd5afdb1e" alt="image" width="400">
